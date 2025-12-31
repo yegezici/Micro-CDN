@@ -1,0 +1,3 @@
+Content Server 2 - file3.txt
+Created: 2025-12-20
+Another sample text file for testing.

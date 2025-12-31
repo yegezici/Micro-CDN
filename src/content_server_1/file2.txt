@@ -1,0 +1,3 @@
+Content Server 1 - file2.txt
+Created: 2025-12-20
+This file intentionally shares its name with content_server_2/file2.txt.
