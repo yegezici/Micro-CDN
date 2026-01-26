@@ -1,0 +1,1 @@
+We implemented a simplified Content Delivery Network (CDN) that distributes files to clients through multiple content servers, coordinated by an index server and monitored by a health server for CSE4074 course in Marmara University.
